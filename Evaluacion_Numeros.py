@@ -4,7 +4,7 @@ mayores = 0
 menores = 0
 iguales = 0
 for i in range (n):
-    num = float(input("Ingrese el número"))
+    num = float(input("Ingrese el número: "))
     if num > 0:
         mayores += 1
     elif num < 0:
